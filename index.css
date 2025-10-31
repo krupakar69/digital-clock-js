@@ -1,0 +1,19 @@
+body{
+    margin: 0px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #ff8a00;
+    background-image: linear-gradient(#ff8a00, #e52e71);
+}
+#clock-box {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+#clock {
+    text-align: center;
+    font-size: 6.5rem;
+    font-family: 'Times New Roman', Times, serif;
+    color: white
+}
